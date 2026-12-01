@@ -1,0 +1,17 @@
+zone_name,in_wknd,orders,on_time
+"Zone A",weekday,557,58.35
+"Zone A",Weekend,235,45.96
+"Zone B",weekday,1052,59.51
+"Zone B",Weekend,429,48.48
+"Zone C",weekday,539,74.77
+"Zone C",Weekend,215,61.40
+"Zone D",weekday,1051,85.82
+"Zone D",Weekend,430,73.26
+"Zone E",weekday,684,79.09
+"Zone E",Weekend,282,68.44
+"Zone F",weekday,725,84.97
+"Zone F",Weekend,287,75.61
+"Zone G",weekday,547,84.64
+"Zone G",Weekend,227,78.85
+"Zone H",weekday,335,86.87
+"Zone H",Weekend,141,80.85
