@@ -70,7 +70,7 @@ All queries are in [`delivery_analysis.sql`](delivery_analysis.sql). Answers and
 
 ## Dashboard
 
-The Excel dashboard includes 4 KPI cards (total orders, SLA breach %, average delay, on-time rate) and 3 charts: SLA breach % by zone, top 10 drivers by late deliveries, and a rolling 7-day average delay. Slicers filter by zone and period (`delivery_dashboard.xlsx`).
+The Excel dashboard includes 4 KPI cards (total orders, SLA breach %, average delay, on-time rate) and 3 charts: SLA breach % by zone, top 10 drivers by late deliveries, and a rolling 7-day average delay. Slicers filter by zone and period ([delivery_dashboard.xlsx](delivery_dashboard.xlsx)).
 
 ---
 
